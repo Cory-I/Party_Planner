@@ -1,0 +1,28 @@
+body {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  justify-content: center;
+  background-color: #cba3d5;
+}
+#partyDetails {
+  grid-column: 2;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: #83598e;
+  color: #e7d6e7;
+  padding: 0.5em 0.5em 0.5em 0.5em;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+#partyList {
+  grid-column: 1;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: #83598e;
+  color: #e7d6e7;
+  padding: 0.5em 0.5em 0.5em 0.5em;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
